@@ -1,0 +1,44 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Apex Coach",
+  "version": "0.1.0",
+  "identifier": "ai.devin.apex-coach",
+  "build": {
+    "beforeDevCommand": "pnpm dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "pnpm build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Apex Coach",
+        "width": 980,
+        "height": 720,
+        "minWidth": 720,
+        "minHeight": 480,
+        "resizable": true,
+        "decorations": true,
+        "transparent": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "category": "Utility",
+    "shortDescription": "Apex Legends real-time AI coach overlay",
+    "longDescription": "Anti-cheat-safe Apex Legends companion overlay. Uses public stat APIs and a multimodal LLM (Gemini Flash) to deliver tactical advice based on screenshots of your own monitor. Never reads game memory or hooks into the Apex process."
+  }
+}
